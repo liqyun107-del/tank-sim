@@ -1,0 +1,412 @@
+{
+  "font": "Heiti SC",
+  "png_dpi": 240,
+  "svg_text": "editable text; same Chinese font as PNG",
+  "claims": {
+    "fig1_four_tank_structure": "两泵交叉分流至上下层，上箱3/4再排入同列下箱1/2。",
+    "fig2_coarse_aggregation": "列体积等效聚合把四维压为二维，参考比例提升不能恢复丢失分量。",
+    "fig3_cross_scale_estimation": "聚合观测来自目标本身；独立源观测来自另一个动力系统，估计器待接入。",
+    "fig4_pminus_vs_pplus": "相同PRBS扰动下，两预设的四个水位响应及参考I/O传输零点不同。"
+  },
+  "geometry": [
+    {
+      "name": "fig1_four_tank_structure",
+      "rectangles_pt": [
+        [
+          25.92,
+          15.300000000000013,
+          1010.8799999999999,
+          596.6999999999999
+        ]
+      ],
+      "alignment": "single schematic; not applicable"
+    },
+    {
+      "name": "fig2_coarse_aggregation",
+      "rectangles_pt": [
+        [
+          25.92,
+          15.300000000000013,
+          1010.8799999999999,
+          596.6999999999999
+        ]
+      ],
+      "alignment": "single schematic; not applicable"
+    },
+    {
+      "name": "fig3_cross_scale_estimation",
+      "rectangles_pt": [
+        [
+          25.92,
+          15.300000000000013,
+          1010.8799999999999,
+          596.6999999999999
+        ]
+      ],
+      "alignment": "single schematic; not applicable"
+    },
+    {
+      "name": "fig4_pminus_vs_pplus",
+      "rectangles_pt": [
+        [
+          82.944,
+          359.3048275862069,
+          498.13314027149323,
+          498.96000000000004
+        ],
+        [
+          585.3228597285067,
+          359.3048275862069,
+          1000.512,
+          498.96000000000004
+        ],
+        [
+          82.944,
+          174.96,
+          498.13314027149323,
+          314.6151724137931
+        ],
+        [
+          585.3228597285067,
+          174.96,
+          1000.512,
+          314.6151724137931
+        ]
+      ],
+      "alignment": "pass"
+    }
+  ],
+  "runs": {
+    "p_minus": {
+      "config": {
+        "schema_version": 2,
+        "preset": "p_minus",
+        "params": {
+          "A": [
+            28.0,
+            32.0,
+            28.0,
+            32.0
+          ],
+          "a": [
+            0.071,
+            0.057,
+            0.071,
+            0.057
+          ],
+          "k": [
+            3.33,
+            3.35
+          ],
+          "gamma": [
+            0.7,
+            0.6
+          ],
+          "g": 981.0,
+          "h_max": [
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "v_max": 10.0
+        },
+        "duration": 60.0,
+        "dt": 0.05,
+        "fine_period": 1.0,
+        "coarse_period": 5.0,
+        "fine_phase": 0.0,
+        "coarse_phase": 0.0,
+        "warmup": 0.0,
+        "seed": 42,
+        "trial_id": 0,
+        "initial": "steady",
+        "mapping": "column_volume",
+        "max_ticks": 100000,
+        "source": {
+          "enabled": false,
+          "initial": "steady",
+          "mismatch": {}
+        },
+        "inputs": [
+          {
+            "kind": "prbs",
+            "bias": 3.0,
+            "amplitude": 0.25,
+            "hold": 10.0
+          },
+          {
+            "kind": "prbs",
+            "bias": 3.0,
+            "amplitude": 0.2,
+            "hold": 13.0
+          }
+        ],
+        "events": [],
+        "process": {
+          "mode": "off",
+          "target_sigma": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_sigma": [
+            0.0,
+            0.0
+          ]
+        },
+        "observation": {
+          "channels": [
+            0,
+            1
+          ],
+          "fine_sigma": [
+            0.03,
+            0.03,
+            0.03,
+            0.03
+          ],
+          "coarse_sigma": [
+            0.03,
+            0.03
+          ],
+          "dropout": 0.0,
+          "outlier_probability": 0.0,
+          "outlier_amplitude": 0.0,
+          "quantum": 0.0
+        }
+      },
+      "x_ref": [
+        12.262967519550696,
+        12.783158403008972,
+        1.6339411322567796,
+        1.4090447025337367
+      ],
+      "Pi": [
+        [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.5,
+          0.0,
+          0.5
+        ]
+      ],
+      "Lambda": [
+        [
+          1.7648482589623609,
+          0.0
+        ],
+        [
+          0.0,
+          1.8014339715891692
+        ],
+        [
+          0.2351517410376392,
+          0.0
+        ],
+        [
+          0.0,
+          0.1985660284108307
+        ]
+      ],
+      "transmission_zeros_per_s": [
+        -0.05969789356489012,
+        -0.017470147623953297
+      ],
+      "zero_io": "continuous-time local (v1,v2) -> (h1,h2)",
+      "records": 1201,
+      "quality": {
+        "boundary_hit_rate": 0.0,
+        "source_boundary_hit_rate": null,
+        "fine_missing_rate": 0.0,
+        "coarse_missing_rate": 0.0,
+        "max_balance_residual": 1.0658141036401503e-13,
+        "max_source_balance_residual": 0.0,
+        "source_target_rmse": null,
+        "structure_rms": 0.0005835713942354065
+      }
+    },
+    "p_plus": {
+      "config": {
+        "schema_version": 2,
+        "preset": "p_plus",
+        "params": {
+          "A": [
+            28.0,
+            32.0,
+            28.0,
+            32.0
+          ],
+          "a": [
+            0.071,
+            0.057,
+            0.071,
+            0.057
+          ],
+          "k": [
+            3.14,
+            3.29
+          ],
+          "gamma": [
+            0.43,
+            0.34
+          ],
+          "g": 981.0,
+          "h_max": [
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "v_max": 10.0
+        },
+        "duration": 60.0,
+        "dt": 0.05,
+        "fine_period": 1.0,
+        "coarse_period": 5.0,
+        "fine_phase": 0.0,
+        "coarse_phase": 0.0,
+        "warmup": 0.0,
+        "seed": 42,
+        "trial_id": 0,
+        "initial": "steady",
+        "mapping": "column_volume",
+        "max_ticks": 100000,
+        "source": {
+          "enabled": false,
+          "initial": "steady",
+          "mismatch": {}
+        },
+        "inputs": [
+          {
+            "kind": "prbs",
+            "bias": 3.15,
+            "amplitude": 0.25,
+            "hold": 10.0
+          },
+          {
+            "kind": "prbs",
+            "bias": 3.15,
+            "amplitude": 0.2,
+            "hold": 13.0
+          }
+        ],
+        "events": [],
+        "process": {
+          "mode": "off",
+          "target_sigma": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_sigma": [
+            0.0,
+            0.0
+          ]
+        },
+        "observation": {
+          "channels": [
+            0,
+            1
+          ],
+          "fine_sigma": [
+            0.03,
+            0.03,
+            0.03,
+            0.03
+          ],
+          "coarse_sigma": [
+            0.03,
+            0.03
+          ],
+          "dropout": 0.0,
+          "outlier_probability": 0.0,
+          "outlier_amplitude": 0.0,
+          "quantum": 0.0
+        }
+      },
+      "x_ref": [
+        12.441864220183483,
+        13.166812925360244,
+        4.730260670665679,
+        4.986334403669725
+      ],
+      "Pi": [
+        [
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.5,
+          0.0,
+          0.5
+        ]
+      ],
+      "Lambda": [
+        [
+          1.4490768381044814,
+          0.0
+        ],
+        [
+          0.0,
+          1.450636926667176
+        ],
+        [
+          0.5509231618955186,
+          0.0
+        ],
+        [
+          0.0,
+          0.549363073332824
+        ]
+      ],
+      "transmission_zeros_per_s": [
+        -0.05624679291237854,
+        0.012758912751523006
+      ],
+      "zero_io": "continuous-time local (v1,v2) -> (h1,h2)",
+      "records": 1201,
+      "quality": {
+        "boundary_hit_rate": 0.0,
+        "source_boundary_hit_rate": null,
+        "fine_missing_rate": 0.0,
+        "coarse_missing_rate": 0.0,
+        "max_balance_residual": 1.3278267374516872e-13,
+        "max_source_balance_residual": 0.0,
+        "source_target_rmse": null,
+        "structure_rms": 0.0008434303955591072
+      }
+    }
+  },
+  "core_sha256": {
+    "tanksim/__init__.py": "6019c63ebd40e87c22b20511647e735366554c2ed61429d2061e97153a40d06a",
+    "tanksim/__main__.py": "82f84400c189876ea75c9797d2846745129c51e01a2f70c809218040afb2e287",
+    "tanksim/cli.py": "33f8d8e4691f60832255e4a384320e96b1672438f3c493ed472b68af22b4c605",
+    "tanksim/config.py": "800070258edd6935d11b230d4d007379da9d319853dd133b1a3169a94fc9d49a",
+    "tanksim/io/export.py": "8d863ebfd5542d1ce97407127c983545a20291659785cb725476d5a3cb326b8b",
+    "tanksim/launcher.py": "2cc3f08b7d8322386e825e193d01bdc4f78d03d072c47c26ddf498f71ebf6717",
+    "tanksim/models/__init__.py": "022b0a330de61280d7f7212e43fc696ed3f4c86851788bb58241c9d1f2885af5",
+    "tanksim/models/four_tank.py": "f72f248a68a5d030470e3788b486b1695d5727f0e97639ef3dc45beef411c057",
+    "tanksim/models/params.py": "efea3b64a5c2768ec2c45a41d3abd2e0fb6b0dd450b8be1dbd83825eecff64ef",
+    "tanksim/models/two_tank.py": "e8c7344e98305710e3681d5bdb40a1f7d8c96619e9ea02676fde5112fc9bde9e",
+    "tanksim/scale/__init__.py": "8f788012b9c2301dbe22549fa91bbcdd429ec8e057e4387a8cc2ccb60956fb56",
+    "tanksim/scale/mapping.py": "13507745b0b8e3161a74cb043287048f482ceec71ae56e076b79a0f619efbf51",
+    "tanksim/server/__init__.py": "fdc5a5b0c761fbb5db6f9c741cdb2585727be1eb45837ce43eb4fedb8270b582",
+    "tanksim/server/__main__.py": "343424013bbffe27bd11550b708812f792d54c5b746e7cd27ff6b5ea39d25b8b",
+    "tanksim/server/app.py": "ed138d79258b1ed8cf37567a54644ad1b4d7b5a206c43e2bef0d6a075134ebea",
+    "tanksim/sim/excitation.py": "2613df3ab0816a4af26821879d2c54e8f74d19d4b3a91b4cca76f09d9e32ecec",
+    "tanksim/sim/integrator.py": "0ffcb75759c6532f722040317c6966d5882a1f4865686d03d3a5fb3836611b9e",
+    "tanksim/sim/noise.py": "53e3a75f210616bc72117068c306370624fd626da1fae8edb55c696de7a9cc05",
+    "tanksim/sim/runner.py": "3c47f6f04a42a8970373fe0dc628a66016de04af56079996b67f2c2d13ec5510"
+  }
+}

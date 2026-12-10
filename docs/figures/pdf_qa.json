@@ -1,0 +1,401 @@
+{
+  "scope": "Internal PDF layout audit copies only; PNG/SVG are the requested deliverables.",
+  "pymupdf_version": "2.2",
+  "pdfjs": {
+    "scope": "Isolated Node/canvas PDF.js engine test; not Codex application UI test.",
+    "external_cmap": false,
+    "useSystemFonts": false,
+    "disableFontFace": true,
+    "useWorkerFetch": false,
+    "status": "completed",
+    "pass": true,
+    "startup_warning": "The historical PDF.js bundle could not resolve its own default @napi-rs/canvas package; this test explicitly loaded the existing installed canvas by absolute path and supplied CanvasFactory and DOMMatrix/Path2D/ImageData. Rendering and text extraction completed without per-document warnings.",
+    "visual_inspection": "All four PDF.js page renders visually inspected alongside the independent PyMuPDF renders; Chinese labels, formulas and diagrams display clearly without missing-glyph boxes.",
+    "limitations": [
+      "Isolated PDF.js 5.4.296 Node/canvas test, not a live Codex preview/UI test.",
+      "PDF files are internal layout-audit copies, not requested deliverables."
+    ],
+    "version": "5.4.296 (verified in local bundle)"
+  },
+  "files": [
+    {
+      "file": ".tmp/figure-qa/fig1_four_tank_structure.pdf",
+      "sha256": "b0ad854e48a60a4727ef87fed6db3a8684a4a96d76478410160059754e4dff2e",
+      "pages": 1,
+      "fonts": [
+        {
+          "name": "FTWEVC+STHeitiSC-Medium",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 4120,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 19,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "EMIRIJ+STHeitiSC-Medium",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 28224,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 26,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "TNQMUU+DejaVuSans-Oblique",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 15224,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 33,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "FDGGQS+DejaVuSans-Oblique",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 12820,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 40,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "DNFQOB+DejaVuSans",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 15408,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 47,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 13524,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 54,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "CBYVNA+STIXSizeOneSym-Regular",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 7356,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 61,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        }
+      ],
+      "cjk_count": 64,
+      "replacement_character_count": 0,
+      "extracted_phrase_checks": {
+        "四水箱": true,
+        "两泵分流": true,
+        "储水池": true
+      },
+      "pymupdf_render": ".tmp/figure-qa/fig1_four_tank_structure.mupdf.png",
+      "pass": true,
+      "pdfjs": {
+        "cjk_count": 64,
+        "replacement_character_count": 0,
+        "phrase_checks": {
+          "四水箱": true,
+          "两泵分流": true,
+          "储水池": true
+        },
+        "warnings": [],
+        "render": ".tmp/figure-qa/fig1_four_tank_structure.pdfjs_no_cmap.png",
+        "pass": true
+      },
+      "frozen_pdf_hash_verified": true,
+      "visual_inspection_pass": true
+    },
+    {
+      "file": ".tmp/figure-qa/fig2_coarse_aggregation.pdf",
+      "sha256": "33ea54d1fb2b851554f97d1047dd330a14bb303ec0e5aee99446d6c7861ae758",
+      "pages": 1,
+      "fonts": [
+        {
+          "name": "BHIIIY+STHeitiSC-Medium",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 6244,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 19,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "HCUKVG+STHeitiSC-Medium",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 48948,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 26,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "GQHDIU+DejaVuSans-Oblique",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 14520,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 33,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "DQNPJQ+DejaVuSans",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 15504,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 40,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "FBSPWN+DejaVuSans",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 14240,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 47,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "EJBFIX+STIXGeneral-Italic",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 7516,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 54,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "GZAAWY+STIXSizeTwoSym-Regular",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 7360,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 61,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        }
+      ],
+      "cjk_count": 113,
+      "replacement_character_count": 0,
+      "extracted_phrase_checks": {
+        "粗尺度聚合": true,
+        "等效水位": true,
+        "不能恢复被平均掉的分量": true
+      },
+      "pymupdf_render": ".tmp/figure-qa/fig2_coarse_aggregation.mupdf.png",
+      "pass": true,
+      "pdfjs": {
+        "cjk_count": 113,
+        "replacement_character_count": 0,
+        "phrase_checks": {
+          "粗尺度聚合": true,
+          "等效水位": true,
+          "不能恢复被平均掉的分量": true
+        },
+        "warnings": [],
+        "render": ".tmp/figure-qa/fig2_coarse_aggregation.pdfjs_no_cmap.png",
+        "pass": true
+      },
+      "frozen_pdf_hash_verified": true,
+      "visual_inspection_pass": true
+    },
+    {
+      "file": ".tmp/figure-qa/fig3_cross_scale_estimation.pdf",
+      "sha256": "0ed6e8099b248d036f313735bd29544b9dfbce345b0098563d2fe7f0570129cd",
+      "pages": 1,
+      "fonts": [
+        {
+          "name": "BBPWPH+STHeitiSC-Medium",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 4448,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 19,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "EMNRZK+STHeitiSC-Medium",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 73700,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 26,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "BQRXUW+DejaVuSans-Oblique",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 15972,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 33,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "FSEDLY+DejaVuSans-Oblique",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 12972,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 40,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "DQNPJQ+DejaVuSans",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 15504,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 47,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "FALOAL+DejaVuSans",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 13756,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 54,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "GZOOPJ+STIXSizeOneSym-Regular",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 7328,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 61,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "GZOOPJ+STIXSizeTwoSym-Regular",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 7328,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 68,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        }
+      ],
+      "cjk_count": 190,
+      "replacement_character_count": 0,
+      "extracted_phrase_checks": {
+        "跨尺度估计": true,
+        "尚未实现估计器": true,
+        "独立两水箱源域": true
+      },
+      "pymupdf_render": ".tmp/figure-qa/fig3_cross_scale_estimation.mupdf.png",
+      "pass": true,
+      "pdfjs": {
+        "cjk_count": 190,
+        "replacement_character_count": 0,
+        "phrase_checks": {
+          "跨尺度估计": true,
+          "尚未实现估计器": true,
+          "独立两水箱源域": true
+        },
+        "warnings": [],
+        "render": ".tmp/figure-qa/fig3_cross_scale_estimation.pdfjs_no_cmap.png",
+        "pass": true
+      },
+      "frozen_pdf_hash_verified": true,
+      "visual_inspection_pass": true
+    },
+    {
+      "file": ".tmp/figure-qa/fig4_pminus_vs_pplus.pdf",
+      "sha256": "5916cade897fd5f6f19dcbec2feff2a4e4b2e2c998f16fae623cd425246569dc",
+      "pages": 1,
+      "fonts": [
+        {
+          "name": "GUDFKA+STHeitiSC-Medium",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 7688,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 19,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "EGSNGC+STHeitiSC-Medium",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 62404,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 26,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        },
+        {
+          "name": "BVQPQY+DejaVuSans",
+          "type": "Type0",
+          "encoding": "Identity-H",
+          "embedded_bytes": 13868,
+          "explicit_ToUnicode": true,
+          "ToUnicode_xref": 33,
+          "has_mapping_entries": true,
+          "requires_external_usecmap": false
+        }
+      ],
+      "cjk_count": 150,
+      "replacement_character_count": 0,
+      "extracted_phrase_checks": {
+        "真实水位": true,
+        "绝对电压不同": true,
+        "连续时间传输零点": true
+      },
+      "pymupdf_render": ".tmp/figure-qa/fig4_pminus_vs_pplus.mupdf.png",
+      "pass": true,
+      "pdfjs": {
+        "cjk_count": 150,
+        "replacement_character_count": 0,
+        "phrase_checks": {
+          "真实水位": true,
+          "绝对电压不同": true,
+          "连续时间传输零点": true
+        },
+        "warnings": [],
+        "render": ".tmp/figure-qa/fig4_pminus_vs_pplus.pdfjs_no_cmap.png",
+        "pass": true
+      },
+      "frozen_pdf_hash_verified": true,
+      "visual_inspection_pass": true
+    }
+  ],
+  "font_and_extraction_pass": true,
+  "independent_render_check": {
+    "engine": "PyMuPDF/MuPDF",
+    "scale": 1.5,
+    "pages_inspected": 4,
+    "status": "passed",
+    "finding": "Chinese content and layout visibly agree with PDF.js renders; no glyph boxes or shifted Chinese characters observed."
+  },
+  "overall_status": "passed"
+}

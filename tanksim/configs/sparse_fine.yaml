@@ -1,0 +1,78 @@
+# tank-sim v2：全部参数已展开；失配 0.1 表示 +10%。
+schema_version: 2
+preset: p_minus
+params:
+  A:
+  - 28.0
+  - 32.0
+  - 28.0
+  - 32.0
+  a:
+  - 0.071
+  - 0.057
+  - 0.071
+  - 0.057
+  k:
+  - 3.33
+  - 3.35
+  gamma:
+  - 0.7
+  - 0.6
+  g: 981.0
+  h_max:
+  - 20.0
+  - 20.0
+  - 20.0
+  - 20.0
+  v_max: 10.0
+duration: 600.0
+dt: 0.05
+fine_period: 5.0
+coarse_period: 1.0
+fine_phase: 0.0
+coarse_phase: 0.0
+warmup: 0.0
+seed: 42
+trial_id: 0
+initial: steady
+mapping: column_volume
+max_ticks: 100000
+source:
+  enabled: false
+  initial: steady
+  mismatch: {}
+inputs:
+- kind: prbs
+  bias: 3.0
+  amplitude: 0.25
+  hold: 20.0
+- kind: prbs
+  bias: 3.0
+  amplitude: 0.2
+  hold: 31.0
+events: []
+process:
+  mode: 'off'
+  target_sigma:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  source_sigma:
+  - 0.0
+  - 0.0
+observation:
+  channels:
+  - 0
+  fine_sigma:
+  - 0.03
+  - 0.03
+  - 0.03
+  - 0.03
+  coarse_sigma:
+  - 0.03
+  - 0.03
+  dropout: 0.0
+  outlier_probability: 0.0
+  outlier_amplitude: 0.0
+  quantum: 0.0

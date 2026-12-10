@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tanksim"
+version = "2.0.0"
+description = "可复现的四水箱与两水箱跨尺度本地仿真"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.5.5", "scipy==1.18.1", "PyYAML==6.0.4", "fastapi==0.166.0", "uvicorn==0.56.0", "websockets==17.4"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0", "httpx==0.29.0", "build==1.6.1"]
+figures = ["matplotlib==3.11.2"]
+figure-qa = ["pymupdf==2.2"]
+
+[project.scripts]
+tanksim = "tanksim.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tanksim*"]
+
+[tool.setuptools.package-data]
+tanksim = ["web/*", "configs/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --basetemp=.tmp/pytest"

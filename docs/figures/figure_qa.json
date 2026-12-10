@@ -1,0 +1,64 @@
+{
+  "png_dpi": 240,
+  "chinese_font": "Heiti SC",
+  "missing_glyphs": 0,
+  "core_files_unchanged": 26,
+  "repeat_png_svg_csv_byte_identical": true,
+  "independent_replay_csv_exact": true,
+  "source_preflight": {
+    "pass": 18,
+    "warn": 3,
+    "fail": 0
+  },
+  "preflight_warning_review": [
+    "TIFF not requested: PNG and SVG are the task contract.",
+    "DPI is passed as a variable: all actual PNG files have 240 dpi.",
+    "Large explanatory diagrams, not a journal submission: width is intentional."
+  ],
+  "panels": {
+    "fig1": "All four tank labels clear of water lines; pump cross-routing verified.",
+    "fig2": "Pi and Lambda computed from Runner; formulas and irreversible aggregation checked.",
+    "fig3": "Two coarse modes distinguished; estimator explicitly unimplemented.",
+    "fig4": "All four states and all 1201 samples per preset; equal panel dimensions; raw single-run trajectories, so no confidence intervals."
+  },
+  "rendered_collision_audits": {
+    "fig4_pminus_vs_pplus.collision": {
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      }
+    },
+    "fig3_cross_scale_estimation.collision": {
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 20,
+        "contained_image_overlays": 0
+      }
+    },
+    "fig2_coarse_aggregation.collision": {
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 9,
+        "contained_image_overlays": 0
+      }
+    },
+    "fig1_four_tank_structure.collision": {
+      "verdict": "PASS",
+      "summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 8,
+        "contained_image_overlays": 0
+      }
+    }
+  },
+  "svg_note": "Editable vector text using local Heiti SC with DejaVu Sans fallback.",
+  "doc_note": "Four paragraphs in a compact 2x2 figure table; Markdown itself has no fixed page size."
+}

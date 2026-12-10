@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1036.8pt" height="612pt" viewBox="0 0 1036.8 612" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 612 
+L 1036.8 612 
+L 1036.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 59.4702 301.6395 
+L 232.4538 301.6395 
+Q 239.841 301.6395 239.841 294.6627 
+L 239.841 186.5223 
+Q 239.841 179.5455 232.4538 179.5455 
+L 59.4702 179.5455 
+Q 52.083 179.5455 52.083 186.5223 
+L 52.083 294.6627 
+Q 52.083 301.6395 59.4702 301.6395 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #edf5fb; stroke: #256ba3; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 296.4762 202.8015 
+L 555.6438 202.8015 
+Q 563.031 202.8015 563.031 195.8247 
+L 563.031 122.5683 
+Q 563.031 115.5915 555.6438 115.5915 
+L 296.4762 115.5915 
+Q 289.089 115.5915 289.089 122.5683 
+L 289.089 195.8247 
+Q 289.089 202.8015 296.4762 202.8015 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #edf5fb; stroke: #256ba3; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 296.4762 356.8725 
+L 555.6438 356.8725 
+Q 563.031 356.8725 563.031 349.8957 
+L 563.031 262.1043 
+Q 563.031 255.1275 555.6438 255.1275 
+L 296.4762 255.1275 
+Q 289.089 255.1275 289.089 262.1043 
+L 289.089 349.8957 
+Q 289.089 356.8725 296.4762 356.8725 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #eaf5f2; stroke: #238078; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 59.4702 505.1295 
+L 232.4538 505.1295 
+Q 239.841 505.1295 239.841 498.1527 
+L 239.841 404.5473 
+Q 239.841 397.5705 232.4538 397.5705 
+L 59.4702 397.5705 
+Q 52.083 397.5705 52.083 404.5473 
+L 52.083 498.1527 
+Q 52.083 505.1295 59.4702 505.1295 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #fbf1e8; stroke: #c16a28; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 296.4762 505.1295 
+L 555.6438 505.1295 
+Q 563.031 505.1295 563.031 498.1527 
+L 563.031 404.5473 
+Q 563.031 397.5705 555.6438 397.5705 
+L 296.4762 397.5705 
+Q 289.089 397.5705 289.089 404.5473 
+L 289.089 498.1527 
+Q 289.089 505.1295 296.4762 505.1295 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #fbf1e8; stroke: #c16a28; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 238.302 218.79 
+L 262.926 218.79 
+L 262.926 160.65 
+L 286.656935 160.65 
+" clip-path="url(#p3af318ecc8)" style="fill: none; stroke: #256ba3; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 280.656935 157.65 
+L 286.656935 160.65 
+L 280.656935 163.65 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #256ba3; stroke: #256ba3; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 238.302 271.116 
+L 262.926 271.116 
+L 262.926 306 
+L 286.656935 306 
+" clip-path="url(#p3af318ecc8)" style="fill: none; stroke: #238078; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 280.656935 303 
+L 286.656935 306 
+L 280.656935 309 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #238078; stroke: #238078; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 238.302 451.35 
+L 286.656935 451.35 
+" clip-path="url(#p3af318ecc8)" style="fill: none; stroke: #c16a28; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 280.656935 448.35 
+L 286.656935 451.35 
+L 280.656935 454.35 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #c16a28; stroke: #c16a28; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 647.3682 356.8725 
+L 774.1818 356.8725 
+Q 781.569 356.8725 781.569 349.8957 
+L 781.569 244.6623 
+Q 781.569 237.6855 774.1818 237.6855 
+L 647.3682 237.6855 
+Q 639.981 237.6855 639.981 244.6623 
+L 639.981 349.8957 
+Q 639.981 356.8725 647.3682 356.8725 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #f5f2fa; stroke-dasharray: 4.995,2.16; stroke-dashoffset: 0; stroke: #7b639d; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 563.3388 160.65 
+L 709.236 160.65 
+L 709.236 235.270535 
+" clip-path="url(#p3af318ecc8)" style="fill: none; stroke-dasharray: 7.03,3.04; stroke-dashoffset: 0; stroke: #256ba3; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 712.236 229.270535 
+L 709.236 235.270535 
+L 706.236 229.270535 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #256ba3; stroke-dasharray: 7.03,3.04; stroke-dashoffset: 0; stroke: #256ba3; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 563.3388 306 
+L 638.164535 306 
+" clip-path="url(#p3af318ecc8)" style="fill: none; stroke-dasharray: 7.03,3.04; stroke-dashoffset: 0; stroke: #238078; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 632.164535 303 
+L 638.164535 306 
+L 632.164535 309 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #238078; stroke-dasharray: 7.03,3.04; stroke-dashoffset: 0; stroke: #238078; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 563.3388 451.35 
+L 709.236 451.35 
+L 709.236 359.287465 
+" clip-path="url(#p3af318ecc8)" style="fill: none; stroke-dasharray: 7.03,3.04; stroke-dashoffset: 0; stroke: #c16a28; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 706.236 365.287465 
+L 709.236 359.287465 
+L 712.236 365.287465 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #c16a28; stroke-dasharray: 7.03,3.04; stroke-dashoffset: 0; stroke: #c16a28; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 841.2822 356.8725 
+L 977.3298 356.8725 
+Q 984.717 356.8725 984.717 349.8957 
+L 984.717 244.6623 
+Q 984.717 237.6855 977.3298 237.6855 
+L 841.2822 237.6855 
+Q 833.895 237.6855 833.895 244.6623 
+L 833.895 349.8957 
+Q 833.895 356.8725 841.2822 356.8725 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #f5f2fa; stroke-dasharray: 4.995,2.16; stroke-dashoffset: 0; stroke: #7b639d; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 781.8768 297.279 
+L 831.462935 297.279 
+" clip-path="url(#p3af318ecc8)" style="fill: none; stroke-dasharray: 7.03,3.04; stroke-dashoffset: 0; stroke: #7b639d; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 825.462935 294.279 
+L 831.462935 297.279 
+L 825.462935 300.279 
+z
+" clip-path="url(#p3af318ecc8)" style="fill: #7b639d; stroke-dasharray: 7.03,3.04; stroke-dashoffset: 0; stroke: #7b639d; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: start; fill: #203447" x="47.466" y="52.65" transform="rotate(-0 47.466 52.65)">03  跨尺度估计：用两类观测约束四个状态</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.5px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: start; fill: #536575" x="47.466" y="81.4284" transform="rotate(-0 47.466 81.4284)">实线为已实现的数据生成；虚线框与虚线箭头为估计器接入示意，当前项目尚未实现估计器。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #203447" x="145.962" y="220.6188" transform="rotate(-0 145.962 220.6188)">真实四水箱</text>
+   </g>
+   <g id="text_4">
+    <!-- $x=(h_1,h_2,h_3,h_4)^\mathsf{T}$ -->
+    <g style="fill: #203447" transform="translate(87.267 258.679)">
+     <text>
+      <tspan x="0" y="-0.991938" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">x</tspan>
+      <tspan x="28.723145" y="-0.991938" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="49.772607" y="-0.991938" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="70.82207" y="-0.991938" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="91.871533" y="-0.991938" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="10.226074" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">=</tspan>
+      <tspan x="23.651367" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">(</tspan>
+      <tspan x="43.107568" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="64.157031" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="85.206494" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="106.255957" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">)</tspan>
+      <tspan x="36.962402" y="0.958056" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">1</tspan>
+      <tspan x="58.011865" y="0.958056" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">2</tspan>
+      <tspan x="79.061328" y="0.958056" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">3</tspan>
+      <tspan x="100.110791" y="0.958056" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">4</tspan>
+      <tspan x="111.452148" y="-6.360938" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">T</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #536575" x="145.962" y="285.9012" transform="rotate(-0 145.962 285.9012)">同一目标系统</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #256ba3" x="426.06" y="145.4796" transform="rotate(-0 426.06 145.4796)">细测量：只量部分水箱</text>
+   </g>
+   <g id="text_7">
+    <!-- $y_f=C_fx+\varepsilon_f$；默认量 $h_1,h_2$ -->
+    <g style="fill: #203447" transform="translate(337.3 179.735)">
+     <text>
+      <tspan x="0" y="-0.75" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">y</tspan>
+      <tspan x="29.303613" y="-0.75" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">C</tspan>
+      <tspan x="42.911914" y="-0.75" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">x</tspan>
+      <tspan x="68.382617" y="-0.75" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">ε</tspan>
+      <tspan x="139.282651" y="-0.75" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="161.951303" y="-0.75" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="8.285156" y="1.349993" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #203447">f</tspan>
+      <tspan x="39.079004" y="1.349993" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #203447">f</tspan>
+      <tspan x="75.95" y="1.349993" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #203447">f</tspan>
+      <tspan x="14.845605" y="-0.75" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">=</tspan>
+      <tspan x="53.924609" y="-0.75" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">+</tspan>
+      <tspan x="154.773569" y="-0.75" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="79.78291" y="-0.75" style="font-size: 14px; font-family: 'Heiti SC'; fill: #203447">；</tspan>
+      <tspan x="93.782849" y="-0.75" style="font-size: 14px; font-family: 'Heiti SC'; fill: #203447">默</tspan>
+      <tspan x="107.782788" y="-0.75" style="font-size: 14px; font-family: 'Heiti SC'; fill: #203447">认</tspan>
+      <tspan x="121.782727" y="-0.75" style="font-size: 14px; font-family: 'Heiti SC'; fill: #203447">量</tspan>
+      <tspan x="135.782666" y="-0.75" style="font-size: 14px; font-family: 'Heiti SC'; fill: #203447"> </tspan>
+      <tspan x="148.155698" y="1.349993" style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #203447">1</tspan>
+      <tspan x="170.82435" y="1.349993" style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #203447">2</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #238078" x="426.06" y="286.7598" transform="rotate(-0 426.06 286.7598)">粗观测 A：聚合模式</text>
+   </g>
+   <g id="text_9">
+    <!-- $y_c=\Pi x+\varepsilon_c$ -->
+    <g style="fill: #203447" transform="translate(377.1 320.246)">
+     <text>
+      <tspan x="0" y="-0.609375" style="font-style: oblique; font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">y</tspan>
+      <tspan x="50.719434" y="-0.609375" style="font-style: oblique; font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">x</tspan>
+      <tspan x="81.648145" y="-0.609375" style="font-style: oblique; font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">ε</tspan>
+      <tspan x="10.060547" y="1.940617" style="font-style: oblique; font-size: 11.9px; font-family: 'DejaVu Sans'; fill: #203447">c</tspan>
+      <tspan x="90.837109" y="1.940617" style="font-style: oblique; font-size: 11.9px; font-family: 'DejaVu Sans'; fill: #203447">c</tspan>
+      <tspan x="20.380078" y="-0.609375" style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">=</tspan>
+      <tspan x="37.93623" y="-0.609375" style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">Π</tspan>
+      <tspan x="64.091992" y="-0.609375" style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">+</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #536575" x="426.06" y="344.0412" transform="rotate(-0 426.06 344.0412)">仍然来自真实四水箱</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #c16a28" x="145.962" y="430.3656" transform="rotate(-0 145.962 430.3656)">独立两水箱源域</text>
+   </g>
+   <g id="text_12">
+    <!-- $z_s=(z_{s,L},z_{s,R})^\mathsf{T}$ -->
+    <g style="fill: #203447" transform="translate(98.317 461.0676)">
+     <text>
+      <tspan x="0" y="-0.991938" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">z</tspan>
+      <tspan x="32.950049" y="-0.991938" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">z</tspan>
+      <tspan x="61.270752" y="-0.991938" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">z</tspan>
+      <tspan x="6.82373" y="0.958056" style="font-style: oblique; font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">s</tspan>
+      <tspan x="39.773779" y="0.958056" style="font-style: oblique; font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">s</tspan>
+      <tspan x="49.180371" y="0.958056" style="font-style: oblique; font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">L</tspan>
+      <tspan x="68.094482" y="0.958056" style="font-style: oblique; font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">s</tspan>
+      <tspan x="77.501074" y="0.958056" style="font-style: oblique; font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">R</tspan>
+      <tspan x="14.452979" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">=</tspan>
+      <tspan x="27.878271" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">(</tspan>
+      <tspan x="54.605713" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="84.179443" y="-0.991938" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #203447">)</tspan>
+      <tspan x="44.514844" y="0.958056" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="72.835547" y="0.958056" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="89.375635" y="-6.360938" style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #203447">T</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #536575" x="145.962" y="488.8098" transform="rotate(-0 145.962 488.8098)">同泵电压，单独积分</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #c16a28" x="426.06" y="430.3656" transform="rotate(-0 426.06 430.3656)">粗观测 B：独立源模式</text>
+   </g>
+   <g id="text_15">
+    <!-- $y_c=z_s+\varepsilon_c$ -->
+    <g style="fill: #203447" transform="translate(380.755 463.2704)">
+     <text>
+      <tspan x="0" y="-0.34375" style="font-style: oblique; font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">y</tspan>
+      <tspan x="37.93623" y="-0.34375" style="font-style: oblique; font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">z</tspan>
+      <tspan x="74.392432" y="-0.34375" style="font-style: oblique; font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">ε</tspan>
+      <tspan x="10.060547" y="2.206242" style="font-style: oblique; font-size: 11.9px; font-family: 'DejaVu Sans'; fill: #203447">c</tspan>
+      <tspan x="46.85957" y="2.206242" style="font-style: oblique; font-size: 11.9px; font-family: 'DejaVu Sans'; fill: #203447">s</tspan>
+      <tspan x="83.581396" y="2.206242" style="font-style: oblique; font-size: 11.9px; font-family: 'DejaVu Sans'; fill: #203447">c</tspan>
+      <tspan x="20.380078" y="-0.34375" style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">=</tspan>
+      <tspan x="56.836279" y="-0.34375" style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447">+</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- 一般 $z_s\ne\Pi x$；存在动态差异 / 参数失配 -->
+    <g style="fill: #536575" transform="translate(323.516 488.5498)">
+     <text>
+      <tspan x="0" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">一</tspan>
+      <tspan x="11.593826" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">般</tspan>
+      <tspan x="23.187653" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575"> </tspan>
+      <tspan x="66.527971" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">；</tspan>
+      <tspan x="78.121797" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">存</tspan>
+      <tspan x="89.715623" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">在</tspan>
+      <tspan x="101.30945" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">动</tspan>
+      <tspan x="112.903276" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">态</tspan>
+      <tspan x="124.497102" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">差</tspan>
+      <tspan x="136.090929" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">异</tspan>
+      <tspan x="147.684755" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575"> </tspan>
+      <tspan x="150.583208" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">/</tspan>
+      <tspan x="155.649706" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575"> </tspan>
+      <tspan x="158.548158" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">参</tspan>
+      <tspan x="170.141985" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">数</tspan>
+      <tspan x="181.735811" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">失</tspan>
+      <tspan x="193.329637" y="-0.03125" style="font-size: 11.6px; font-family: 'Heiti SC'; fill: #536575">配</tspan>
+      <tspan x="26.086105" y="-0.03125" style="font-style: oblique; font-size: 11.6px; font-family: 'DejaVu Sans'; fill: #536575">z</tspan>
+      <tspan x="59.666826" y="-0.03125" style="font-style: oblique; font-size: 11.6px; font-family: 'DejaVu Sans'; fill: #536575">x</tspan>
+      <tspan x="32.171692" y="1.708744" style="font-style: oblique; font-size: 8.12px; font-family: 'DejaVu Sans'; fill: #536575">s</tspan>
+      <tspan x="38.975832" y="-0.03125" style="font-size: 11.6px; font-family: 'DejaVu Sans'; fill: #536575">≠</tspan>
+      <tspan x="50.948869" y="-0.03125" style="font-size: 11.6px; font-family: 'DejaVu Sans'; fill: #536575">Π</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 12px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #536575" x="426.06" y="381.8322" transform="rotate(-0 426.06 381.8322)">A / B 按配置二选一</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #203447" x="710.775" y="275.6304" transform="rotate(-0 710.775 275.6304)">估计器</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 12px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #203447" x="710.775" y="308.5758" transform="rotate(-0 710.775 308.5758)">模型 + 两类观测</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 14px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #7b639d" x="710.775" y="338.3658" transform="rotate(-0 710.775 338.3658)">待接入</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #203447" x="909.306" y="273.8304" transform="rotate(-0 909.306 273.8304)">四水箱状态估计</text>
+   </g>
+   <g id="text_22">
+    <!-- $\widehat{x}=(\widehat h_1,\widehat h_2,\widehat h_3,\widehat h_4)^\mathsf{T}$ -->
+    <g style="fill: #203447" transform="translate(854.886 309.8358)">
+     <text>
+      <tspan x="8.34375" y="-4.921875" style="font-size: 7.25266px; font-family: 'STIXSizeTwoSym'; fill: #203447">̂</tspan>
+      <tspan x="0" y="-0.953125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">x</tspan>
+      <tspan x="26.513672" y="-0.953125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="46.058789" y="-0.953125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="65.603906" y="-0.953125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="85.149023" y="-0.953125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">h</tspan>
+      <tspan x="9.439453" y="-0.953125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">=</tspan>
+      <tspan x="21.832031" y="-0.953125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">(</tspan>
+      <tspan x="39.906445" y="-0.953125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="59.451562" y="-0.953125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="78.99668" y="-0.953125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">,</tspan>
+      <tspan x="98.541797" y="-0.953125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #203447">)</tspan>
+      <tspan x="34.701172" y="-5.28125" style="font-size: 11.386047px; font-family: 'STIXSizeOneSym'; fill: #203447">̂</tspan>
+      <tspan x="54.246289" y="-5.28125" style="font-size: 11.386047px; font-family: 'STIXSizeOneSym'; fill: #203447">̂</tspan>
+      <tspan x="73.791406" y="-5.28125" style="font-size: 11.386047px; font-family: 'STIXSizeOneSym'; fill: #203447">̂</tspan>
+      <tspan x="93.336523" y="-5.28125" style="font-size: 11.386047px; font-family: 'STIXSizeOneSym'; fill: #203447">̂</tspan>
+      <tspan x="34.233984" y="0.846869" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #203447">1</tspan>
+      <tspan x="53.779102" y="0.846869" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #203447">2</tspan>
+      <tspan x="73.324219" y="0.846869" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #203447">3</tspan>
+      <tspan x="92.869336" y="0.846869" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #203447">4</tspan>
+      <tspan x="103.338281" y="-5.909125" style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #203447">T</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11.5px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #536575" x="909.306" y="337.4658" transform="rotate(-0 909.306 337.4658)">不是直接用 Λ 复原</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 12px; font-family: 'Heiti SC', 'DejaVu Sans'; text-anchor: middle; fill: #536575" x="518.4" y="559.1592" transform="rotate(-0 518.4 559.1592)">默认：细测量每 1 s、粗观测每 5 s；测量噪声标准差均为 0.03 cm。独立源仅匹配名义平衡点。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3af318ecc8">
+   <rect x="25.92" y="15.3" width="984.96" height="581.4"/>
+  </clipPath>
+ </defs>
+</svg>
